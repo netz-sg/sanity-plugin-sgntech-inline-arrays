@@ -1,5 +1,6 @@
 import {Stack, Text} from '@sanity/ui'
-import {ObjectInputMember, type ObjectItemProps} from 'sanity'
+import type {ObjectItemProps} from 'sanity'
+import {ObjectInputMember} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 /** What we need from `inputProps` to render an item's fields ourselves. */
 type Renderable = ObjectItemProps['inputProps']

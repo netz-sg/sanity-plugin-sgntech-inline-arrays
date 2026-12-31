@@ -1,3 +1,4 @@
+import '@sanity/ui/styles.css'
 import {definePlugin} from 'sanity'
 
 // Loaded for its declaration only: adds `options.inline` to Sanity's array

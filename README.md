@@ -49,7 +49,7 @@ A plugin is now the only way this happens.
 npm install sanity-plugin-sgntech-inline-arrays
 ```
 
-Sanity Studio 6.9.2 or newer (Sanity UI v4) and React 19.2. For Studio v5 or older v6 releases, install version 1.x.
+Sanity Studio 6.27.0 or newer, including v7 (Sanity UI v4), React 19.2 and Node.js 22.12. For Studio 6.9.2 to 6.26, install version 2.x; for Studio v5 or older v6 releases, version 1.x.
 
 ## Usage
 
@@ -178,9 +178,9 @@ out, and anything in `exclude`.
 
 ## Verified against
 
-Sanity Studio **6.8.0**, React **19.2.8**. Because the APIs involved are marked beta and internal,
-re-check after a Studio upgrade; the fallback means the failure mode is "the plugin stops
-applying", not a broken form.
+Sanity Studio **6.27.0** and **7.1.0**, React **19.3.1**. Because the APIs involved are marked
+beta and internal, re-check after a Studio upgrade; the fallback means the failure mode is "the
+plugin stops applying", not a broken form.
 
 ## Develop
 
